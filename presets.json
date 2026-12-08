@@ -1,0 +1,13 @@
+{
+  "_comment": "Complementary mapping (report, section 5.4): sadness -> 'happy' light, anger -> 'relax' light, happiness -> 'neutral' light.",
+  "presets": {
+    "happy":   { "mode": "colour", "rgb": [255, 180, 40],  "brightness": 100 },
+    "relax":   { "mode": "colour", "rgb": [70, 130, 255],  "brightness": 60 },
+    "neutral": { "mode": "white",  "brightness": 80, "colour_temp": 50 }
+  },
+  "emotion_to_preset": {
+    "sadness":   "happy",
+    "anger":     "relax",
+    "happiness": "neutral"
+  }
+}
